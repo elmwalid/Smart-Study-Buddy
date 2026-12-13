@@ -1,0 +1,968 @@
+[
+    {
+        "id": "a82fd56a1a1be24f",
+        "type": "tab",
+        "label": "Flow 1",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "7776fe827761ce5a",
+        "type": "serial-port",
+        "name": "",
+        "serialport": "/dev/cu.usbmodem1101",
+        "serialbaud": "9600",
+        "databits": 8,
+        "parity": "none",
+        "stopbits": 1,
+        "waitfor": "",
+        "dtr": "none",
+        "rts": "none",
+        "cts": "none",
+        "dsr": "none",
+        "newline": "\\n",
+        "bin": "false",
+        "out": "char",
+        "addchar": "",
+        "responsetimeout": 10000
+    },
+    {
+        "id": "500f06e51a1e3056",
+        "type": "ui-base",
+        "name": "Smart Study Buddy",
+        "path": "/dashboard",
+        "appIcon": "",
+        "includeClientData": true,
+        "acceptsClientConfig": [
+            "ui-notification",
+            "ui-control"
+        ],
+        "showPathInSidebar": false,
+        "headerContent": "page",
+        "navigationStyle": "default",
+        "titleBarStyle": "default",
+        "showReconnectNotification": true,
+        "notificationDisplayTime": 1,
+        "showDisconnectNotification": true,
+        "allowInstall": false
+    },
+    {
+        "id": "cb727494052e32a9",
+        "type": "ui-theme",
+        "name": "Default Theme",
+        "colors": {
+            "surface": "#fcfcfd",
+            "primary": "#0d74ce",
+            "bgPage": "#f9f9fb",
+            "groupBg": "#ffffff",
+            "groupOutline": "#d9d9e0"
+        },
+        "sizes": {
+            "density": "default",
+            "pagePadding": "12px",
+            "groupGap": "12px",
+            "groupBorderRadius": "4px",
+            "widgetGap": "12px"
+        }
+    },
+    {
+        "id": "c6e63c7bef60d4d8",
+        "type": "ui-page",
+        "name": "Overzicht",
+        "ui": "500f06e51a1e3056",
+        "path": "/overzicht",
+        "icon": "home",
+        "layout": "grid",
+        "theme": "cb727494052e32a9",
+        "breakpoints": [
+            {
+                "name": "Default",
+                "px": "0",
+                "cols": "3"
+            },
+            {
+                "name": "Tablet",
+                "px": "576",
+                "cols": "6"
+            },
+            {
+                "name": "Small Desktop",
+                "px": "768",
+                "cols": "9"
+            },
+            {
+                "name": "Desktop",
+                "px": "1024",
+                "cols": "12"
+            }
+        ],
+        "tabs": [],
+        "untabbedGroups": "tabs",
+        "order": 1,
+        "className": "",
+        "visible": "true",
+        "disabled": "false"
+    },
+    {
+        "id": "7f6f42b54e308836",
+        "type": "ui-group",
+        "name": "Smart Study Buddy",
+        "page": "c6e63c7bef60d4d8",
+        "width": 6,
+        "height": 1,
+        "order": 1,
+        "showTitle": true,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default",
+        "keepLoaded": false,
+        "tab": ""
+    },
+    {
+        "id": "a3d643f22af77097",
+        "type": "ui-group",
+        "name": "Group 2",
+        "page": "c6e63c7bef60d4d8",
+        "width": 6,
+        "height": 1,
+        "order": 2,
+        "className": "",
+        "visible": true,
+        "disabled": false,
+        "groupType": "default",
+        "keepLoaded": false,
+        "tab": ""
+    },
+    {
+        "id": "46ab07aeaf292170",
+        "type": "ui-page",
+        "name": "Extra informatie",
+        "ui": "500f06e51a1e3056",
+        "path": "extra-info",
+        "icon": "info",
+        "layout": "grid",
+        "theme": "cb727494052e32a9",
+        "breakpoints": [
+            {
+                "name": "Default",
+                "px": "0",
+                "cols": "3"
+            },
+            {
+                "name": "Tablet",
+                "px": "576",
+                "cols": "6"
+            },
+            {
+                "name": "Small Desktop",
+                "px": "768",
+                "cols": "9"
+            },
+            {
+                "name": "Desktop",
+                "px": "1024",
+                "cols": "12"
+            }
+        ],
+        "tabs": [],
+        "untabbedGroups": "tabs",
+        "order": 2,
+        "className": "",
+        "visible": "true",
+        "disabled": "false"
+    },
+    {
+        "id": "eca448cf982789d6",
+        "type": "ui-group",
+        "name": "Projectinformatie",
+        "page": "46ab07aeaf292170",
+        "width": 6,
+        "height": 1,
+        "order": 1,
+        "showTitle": false,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default",
+        "keepLoaded": false,
+        "tab": ""
+    },
+    {
+        "id": "a85709c737d8550e",
+        "type": "serial in",
+        "z": "a82fd56a1a1be24f",
+        "name": "serial in ",
+        "serial": "7776fe827761ce5a",
+        "x": 530,
+        "y": 1960,
+        "wires": [
+            [
+                "fea40d7b1a06f18b"
+            ]
+        ]
+    },
+    {
+        "id": "dd5fea351461554a",
+        "type": "debug",
+        "z": "a82fd56a1a1be24f",
+        "name": "debug 1",
+        "active": false,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "false",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 1140,
+        "y": 2080,
+        "wires": []
+    },
+    {
+        "id": "fea40d7b1a06f18b",
+        "type": "function",
+        "z": "a82fd56a1a1be24f",
+        "name": "Regex Validation",
+        "func": "let data = msg.payload.toString().trim();\n\nlet regex = /^\\d{1,4},-?\\d+(\\.\\d+)?,-?\\d+(\\.\\d+)?,[01],[01]$/;\n\nif (!regex.test(data)) {\n    return null;\n}\n\nlet waarden = data.split(\",\").map(Number);\n\nif (waarden[0] < 0 || waarden[0] > 1023) {\n    return null;\n}\n\nmsg.payload = {\n    raw: waarden[0],\n    temperatuur: waarden[1],\n    afstand: waarden[2],\n    knop: waarden[3],\n    led: waarden[4]\n};\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 770,
+        "y": 2300,
+        "wires": [
+            [
+                "dd5fea351461554a",
+                "96a95dbd9892451d",
+                "d7b949fd2e5b4eca",
+                "a9ae0bd97cdced11",
+                "80c578aa7734a090",
+                "1cb289dc29b242f7",
+                "f1d53d9d7447ec5b",
+                "694f7d7210e3b3fe",
+                "75fe48d301f6b461",
+                "8a43291cce211cd8"
+            ]
+        ]
+    },
+    {
+        "id": "04f5fb1e0656b57d",
+        "type": "ui-gauge",
+        "z": "a82fd56a1a1be24f",
+        "name": "Temperatuurmeter",
+        "group": "7f6f42b54e308836",
+        "order": 9,
+        "value": "payload",
+        "valueType": "msg",
+        "width": 3,
+        "height": 3,
+        "gtype": "gauge-half",
+        "gstyle": "needle",
+        "title": "Temperatuur",
+        "alwaysShowTitle": false,
+        "floatingTitlePosition": "top-left",
+        "units": "°C",
+        "icon": "",
+        "prefix": "",
+        "suffix": "",
+        "segments": [
+            {
+                "from": "0",
+                "color": "#5cd65c",
+                "text": "",
+                "textType": "label"
+            },
+            {
+                "from": "25",
+                "color": "#ffc800",
+                "text": "",
+                "textType": "label"
+            },
+            {
+                "from": "27",
+                "color": "#ea5353",
+                "text": "",
+                "textType": "label"
+            }
+        ],
+        "min": 0,
+        "max": "50",
+        "sizeThickness": 16,
+        "sizeGap": 4,
+        "sizeKeyThickness": 8,
+        "styleRounded": true,
+        "styleGlow": false,
+        "className": "",
+        "x": 470,
+        "y": 600,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "d7b949fd2e5b4eca",
+        "type": "function",
+        "z": "a82fd56a1a1be24f",
+        "name": "Lichtpercentage",
+        "func": "msg.payload = msg.payload.temperatuur;\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 940,
+        "y": 520,
+        "wires": [
+            [
+                "04f5fb1e0656b57d"
+            ]
+        ]
+    },
+    {
+        "id": "96a95dbd9892451d",
+        "type": "function",
+        "z": "a82fd56a1a1be24f",
+        "name": "Afstand",
+        "func": "if (msg.payload.afstand === -1) {\n    return null;\n}\n\nmsg.payload = Number(msg.payload.afstand);\nmsg.topic = \"Afstand\";\nmsg.timestamp = Date.now();\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 1200,
+        "y": 520,
+        "wires": [
+            [
+                "fba94cc73a259f08",
+                "e4ffa7e010064aac"
+            ]
+        ]
+    },
+    {
+        "id": "fba94cc73a259f08",
+        "type": "ui-gauge",
+        "z": "a82fd56a1a1be24f",
+        "name": "Afstandsmeter",
+        "group": "7f6f42b54e308836",
+        "order": 11,
+        "value": "payload",
+        "valueType": "msg",
+        "width": 3,
+        "height": 3,
+        "gtype": "gauge-half",
+        "gstyle": "needle",
+        "title": "afstand",
+        "alwaysShowTitle": false,
+        "floatingTitlePosition": "top-left",
+        "units": "cm",
+        "icon": "",
+        "prefix": "",
+        "suffix": "",
+        "segments": [
+            {
+                "from": "0",
+                "color": "#5cd65c",
+                "text": "",
+                "textType": "label"
+            },
+            {
+                "from": "20",
+                "color": "#ffc800",
+                "text": "",
+                "textType": "label"
+            },
+            {
+                "from": "30",
+                "color": "#ea5353",
+                "text": "",
+                "textType": "label"
+            }
+        ],
+        "min": 0,
+        "max": "400",
+        "sizeThickness": 16,
+        "sizeGap": 4,
+        "sizeKeyThickness": 8,
+        "styleRounded": true,
+        "styleGlow": false,
+        "className": "",
+        "x": 1540,
+        "y": 520,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "e4ffa7e010064aac",
+        "type": "ui-chart",
+        "z": "a82fd56a1a1be24f",
+        "d": true,
+        "group": "7f6f42b54e308836",
+        "name": "Afstandsgrafiek",
+        "label": "Afstand doorheen de tijd",
+        "order": 12,
+        "chartType": "line",
+        "category": "topic",
+        "categoryType": "msg",
+        "xAxisLabel": "tijd",
+        "xAxisProperty": "",
+        "xAxisPropertyType": "timestamp",
+        "xAxisType": "time",
+        "xAxisFormat": "",
+        "xAxisFormatType": "auto",
+        "xmin": "",
+        "xmax": "",
+        "yAxisLabel": "Afstand (cm)",
+        "yAxisProperty": "payload",
+        "yAxisPropertyType": "msg",
+        "ymin": "",
+        "ymax": "400",
+        "bins": 10,
+        "action": "append",
+        "stackSeries": false,
+        "pointShape": "circle",
+        "pointRadius": 4,
+        "showLegend": true,
+        "removeOlder": "5",
+        "removeOlderUnit": "60",
+        "removeOlderPoints": "",
+        "colors": [
+            "#0095ff",
+            "#ff0000",
+            "#ff7f0e",
+            "#2ca02c",
+            "#a347e1",
+            "#d62728",
+            "#ff9896",
+            "#9467bd",
+            "#c5b0d5"
+        ],
+        "textColor": [
+            "#666666"
+        ],
+        "textColorDefault": true,
+        "gridColor": [
+            "#e5e5e5"
+        ],
+        "gridColorDefault": true,
+        "width": 6,
+        "height": 8,
+        "className": "",
+        "interpolation": "linear",
+        "x": 880,
+        "y": 660,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "a9ae0bd97cdced11",
+        "type": "function",
+        "z": "a82fd56a1a1be24f",
+        "name": "Ruwe lichtwaarde",
+        "func": "msg.payload = msg.payload.raw;\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 450,
+        "y": 740,
+        "wires": [
+            [
+                "ce2f8fd2e76a53af"
+            ]
+        ]
+    },
+    {
+        "id": "ce2f8fd2e76a53af",
+        "type": "ui-text",
+        "z": "a82fd56a1a1be24f",
+        "group": "7f6f42b54e308836",
+        "order": 10,
+        "width": 0,
+        "height": 0,
+        "name": "Ruwe temperatuurwaarde",
+        "label": "Ruwe waarde (0–1023)",
+        "format": "{{msg.payload}}",
+        "layout": "row-spread",
+        "style": false,
+        "font": "",
+        "fontSize": 16,
+        "color": "#717171",
+        "wrapText": false,
+        "className": "",
+        "value": "payload",
+        "valueType": "msg",
+        "x": 1330,
+        "y": 360,
+        "wires": []
+    },
+    {
+        "id": "80c578aa7734a090",
+        "type": "function",
+        "z": "a82fd56a1a1be24f",
+        "name": "Name: Joystickstatus",
+        "func": "if (msg.payload.knop === 0) {\n    msg.payload = \"Ingedrukt\";\n} else {\n    msg.payload = \"Losgelaten\";\n}\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 900,
+        "y": 860,
+        "wires": [
+            [
+                "3d1030b036badf9b"
+            ]
+        ]
+    },
+    {
+        "id": "3d1030b036badf9b",
+        "type": "ui-text",
+        "z": "a82fd56a1a1be24f",
+        "group": "7f6f42b54e308836",
+        "order": 8,
+        "width": 0,
+        "height": 0,
+        "name": "Joystickstatus",
+        "label": "Joystickstatus",
+        "format": "{{msg.payload}}",
+        "layout": "row-spread",
+        "style": false,
+        "font": "",
+        "fontSize": 16,
+        "color": "#717171",
+        "wrapText": false,
+        "className": "",
+        "value": "payload",
+        "valueType": "msg",
+        "x": 1320,
+        "y": 760,
+        "wires": []
+    },
+    {
+        "id": "1cb289dc29b242f7",
+        "type": "function",
+        "z": "a82fd56a1a1be24f",
+        "name": "LED-status",
+        "func": "if (msg.payload.led === 1) {\n    msg.payload = \"AAN\";\n}\nelse {\n    msg.payload = \"UIT\";\n}\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 550,
+        "y": 900,
+        "wires": [
+            [
+                "88035179efd5be5b"
+            ]
+        ]
+    },
+    {
+        "id": "88035179efd5be5b",
+        "type": "ui-text",
+        "z": "a82fd56a1a1be24f",
+        "group": "7f6f42b54e308836",
+        "order": 7,
+        "width": 0,
+        "height": 0,
+        "name": "LED-status",
+        "label": "LED-status",
+        "format": "{{msg.payload}}",
+        "layout": "row-spread",
+        "style": false,
+        "font": "",
+        "fontSize": 16,
+        "color": "#717171",
+        "wrapText": false,
+        "className": "",
+        "value": "payload",
+        "valueType": "msg",
+        "x": 1290,
+        "y": 940,
+        "wires": []
+    },
+    {
+        "id": "f1d53d9d7447ec5b",
+        "type": "function",
+        "z": "a82fd56a1a1be24f",
+        "name": "Gemiddelde temperatuur",
+        "func": "if (msg.payload === \"reset\") {\n    context.set(\"metingen\", []);\n    msg.payload = \"Geen metingen\";\n    return msg;\n}\n\nlet metingen = context.get(\"metingen\") || [];\n\nmetingen.push(msg.payload.temperatuur);\n\nif (metingen.length > 20) {\n    metingen.shift();\n}\n\ncontext.set(\"metingen\", metingen);\n\nlet totaal = 0;\n\nfor (let i = 0; i < metingen.length; i++) {\n    totaal += metingen[i];\n}\n\nlet gemiddelde = totaal / metingen.length;\n\nmsg.payload = gemiddelde.toFixed(2) + \" °C\";\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 570,
+        "y": 2560,
+        "wires": [
+            [
+                "18cd879f63b40bb6"
+            ]
+        ]
+    },
+    {
+        "id": "18cd879f63b40bb6",
+        "type": "ui-text",
+        "z": "a82fd56a1a1be24f",
+        "group": "7f6f42b54e308836",
+        "order": 6,
+        "width": 0,
+        "height": 0,
+        "name": "Gemiddelde temperatuur",
+        "label": "Gemiddelde temperatuur",
+        "format": "{{msg.payload}}",
+        "layout": "row-spread",
+        "style": false,
+        "font": "",
+        "fontSize": 16,
+        "color": "#717171",
+        "wrapText": false,
+        "className": "",
+        "value": "payload",
+        "valueType": "msg",
+        "x": 930,
+        "y": 2400,
+        "wires": []
+    },
+    {
+        "id": "694f7d7210e3b3fe",
+        "type": "function",
+        "z": "a82fd56a1a1be24f",
+        "name": " waarschuwingteller",
+        "func": "\nlet aantal = context.get(\"aantal\") ?? 0;\nlet vorige = context.get(\"vorige\") ?? false;\n\n// Resetknop\nif (typeof msg.payload === \"string\" && msg.payload.trim() === \"reset\") {\n    context.set(\"aantal\", 0);\n    msg.payload = 0;\n    return msg;\n}\n\n// Controleer of er een geldige sensorwaarde is\nif (typeof msg.payload !== \"object\" || msg.payload === null) {\n    return null;\n}\n\n// Waarschuwingen tellen\nlet waarschuwing = msg.payload.led === 1;\n\nif (waarschuwing && !vorige) {\n    aantal++;\n}\n\ncontext.set(\"aantal\", aantal);\ncontext.set(\"vorige\", waarschuwing);\n\nmsg.payload = aantal;\n\nreturn msg;\n",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 550,
+        "y": 2400,
+        "wires": [
+            [
+                "e06b05f9374cde06"
+            ]
+        ]
+    },
+    {
+        "id": "8a43291cce211cd8",
+        "type": "ui-button",
+        "z": "a82fd56a1a1be24f",
+        "group": "7f6f42b54e308836",
+        "name": "Reset statistieken",
+        "label": "Reset statistieken",
+        "order": 5,
+        "width": 0,
+        "height": 0,
+        "emulateClick": false,
+        "tooltip": "",
+        "color": "",
+        "bgcolor": "",
+        "className": "",
+        "icon": "",
+        "iconPosition": "left",
+        "payload": "reset ",
+        "payloadType": "str",
+        "topic": "topic",
+        "topicType": "msg",
+        "buttonColor": "",
+        "textColor": "",
+        "iconColor": "",
+        "enableClick": true,
+        "enablePointerdown": false,
+        "pointerdownPayload": "",
+        "pointerdownPayloadType": "str",
+        "enablePointerup": false,
+        "pointerupPayload": "",
+        "pointerupPayloadType": "str",
+        "x": 230,
+        "y": 2060,
+        "wires": [
+            [
+                "694f7d7210e3b3fe",
+                "f1d53d9d7447ec5b",
+                "1d641e642c733131"
+            ]
+        ]
+    },
+    {
+        "id": "75fe48d301f6b461",
+        "type": "function",
+        "z": "a82fd56a1a1be24f",
+        "name": "Live waarschuwing",
+        "func": "let maxTemp = flow.get(\"maxTemperatuur\") ?? 28;\nlet minAfstand = flow.get(\"minAfstand\") ?? 20;\n\nif (msg.payload.temperatuur > maxTemp) {\n    msg.payload = \"🔴 Te warm!\";\n}\nelse if (msg.payload.afstand > 0 &&\n    msg.payload.afstand < minAfstand) {\n    msg.payload = \"🔴 Te dichtbij!\";\n}\nelse if (msg.payload.knop === 0) {\n    msg.payload = \"🔴 Joystick ingedrukt!\";\n}\nelse if (msg.payload.afstand <= 0) {\n    msg.payload = \"🟠 Geen afstandsmeting\";\n}\nelse {\n    msg.payload = \"🟢 Alles in orde\";\n}\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 950,
+        "y": 1420,
+        "wires": [
+            [
+                "e547ea9329130ab2"
+            ]
+        ]
+    },
+    {
+        "id": "e547ea9329130ab2",
+        "type": "ui-text",
+        "z": "a82fd56a1a1be24f",
+        "group": "7f6f42b54e308836",
+        "order": 4,
+        "width": 0,
+        "height": 0,
+        "name": "Studiestatus",
+        "label": "Studiestatus",
+        "format": "{{msg.payload}}",
+        "layout": "row-spread",
+        "style": false,
+        "font": "",
+        "fontSize": 16,
+        "color": "#717171",
+        "wrapText": false,
+        "className": "",
+        "value": "payload",
+        "valueType": "msg",
+        "x": 1320,
+        "y": 1320,
+        "wires": []
+    },
+    {
+        "id": "327f56804cf4ba1a",
+        "type": "ui-slider",
+        "z": "a82fd56a1a1be24f",
+        "group": "7f6f42b54e308836",
+        "name": "Temperatuurslider",
+        "label": "Maximumtemperatuur",
+        "tooltip": "",
+        "order": 3,
+        "width": 0,
+        "height": 0,
+        "passthru": false,
+        "outs": "all",
+        "topic": "topic",
+        "topicType": "msg",
+        "thumbLabel": "true",
+        "showTicks": "always",
+        "min": "15",
+        "max": "40",
+        "step": 1,
+        "className": "",
+        "iconPrepend": "",
+        "iconAppend": "",
+        "color": "",
+        "colorTrack": "",
+        "colorThumb": "",
+        "showTextField": false,
+        "x": 470,
+        "y": 1560,
+        "wires": [
+            [
+                "b1fad51679be2e39"
+            ]
+        ]
+    },
+    {
+        "id": "9bba792ab64cd5e4",
+        "type": "serial out",
+        "z": "a82fd56a1a1be24f",
+        "name": "serial out",
+        "serial": "7776fe827761ce5a",
+        "x": 1300,
+        "y": 1580,
+        "wires": []
+    },
+    {
+        "id": "b1fad51679be2e39",
+        "type": "function",
+        "z": "a82fd56a1a1be24f",
+        "name": "Temperatuurcommando",
+        "func": "let waarde = Number(msg.payload);\n\nflow.set(\"maxTemperatuur\", waarde);\n\nmsg.payload = \"TEMP:\" + waarde + \"\\n\";\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 810,
+        "y": 1700,
+        "wires": [
+            [
+                "9bba792ab64cd5e4"
+            ]
+        ]
+    },
+    {
+        "id": "3a9176c7591a5150",
+        "type": "ui-slider",
+        "z": "a82fd56a1a1be24f",
+        "group": "7f6f42b54e308836",
+        "name": "Afstandsslider",
+        "label": "Minimumafstand (cm)",
+        "tooltip": "",
+        "order": 2,
+        "width": 0,
+        "height": 0,
+        "passthru": false,
+        "outs": "all",
+        "topic": "topic",
+        "topicType": "msg",
+        "thumbLabel": "true",
+        "showTicks": "always",
+        "min": "5",
+        "max": "60",
+        "step": 1,
+        "className": "",
+        "iconPrepend": "",
+        "iconAppend": "",
+        "color": "",
+        "colorTrack": "",
+        "colorThumb": "",
+        "showTextField": false,
+        "x": 550,
+        "y": 1760,
+        "wires": [
+            [
+                "e914e45e73a97660"
+            ]
+        ]
+    },
+    {
+        "id": "e914e45e73a97660",
+        "type": "function",
+        "z": "a82fd56a1a1be24f",
+        "name": "Afstandscommando",
+        "func": "let waarde = Number(msg.payload);\n\nflow.set(\"minAfstand\", waarde);\n\nmsg.payload = \"DIST:\" + waarde + \"\\n\";\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 1220,
+        "y": 1800,
+        "wires": [
+            [
+                "9bba792ab64cd5e4"
+            ]
+        ]
+    },
+    {
+        "id": "e06b05f9374cde06",
+        "type": "ui-text",
+        "z": "a82fd56a1a1be24f",
+        "group": "7f6f42b54e308836",
+        "order": 1,
+        "width": 0,
+        "height": 0,
+        "name": "Aantal waarschuwingen",
+        "label": "Aantal waarschuwingen",
+        "format": "{{msg.payload}}",
+        "layout": "row-spread",
+        "style": false,
+        "font": "",
+        "fontSize": 16,
+        "color": "#717171",
+        "wrapText": false,
+        "className": "",
+        "value": "payload",
+        "valueType": "msg",
+        "x": 570,
+        "y": 2480,
+        "wires": []
+    },
+    {
+        "id": "ff004a58a66b8851",
+        "type": "inject",
+        "z": "a82fd56a1a1be24f",
+        "name": "timestamp",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "1",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "",
+        "payloadType": "date",
+        "x": 690,
+        "y": 1500,
+        "wires": [
+            [
+                "dd5fea351461554a"
+            ]
+        ]
+    },
+    {
+        "id": "1d641e642c733131",
+        "type": "debug",
+        "z": "a82fd56a1a1be24f",
+        "name": "debug 2",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 440,
+        "y": 2060,
+        "wires": []
+    },
+    {
+        "id": "446122f9eaa77cc7",
+        "type": "ui-template",
+        "z": "a82fd56a1a1be24f",
+        "group": "eca448cf982789d6",
+        "page": "",
+        "ui": "",
+        "name": "Smart Study Buddy Info",
+        "order": 1,
+        "width": 0,
+        "height": 0,
+        "head": "",
+        "format": "\n<template>\n    <div class=\"study-info\">\n        <h1>📚 Smart Study Buddy</h1>\n        <p>Jouw slimme studieomgeving</p>\n\n        <div class=\"study-card\">\n            <h2>🌡️ Temperatuur</h2>\n            <p>Controleert de temperatuur van je studieomgeving.</p>\n        </div>\n\n        <div class=\"study-card\">\n            <h2>📏 Afstand</h2>\n            <p>Waarschuwt wanneer je te dichtbij zit.</p>\n        </div>\n\n        <div class=\"study-card\">\n            <h2>🕹️ Joystick</h2>\n            <p>Activeert handmatig een waarschuwing.</p>\n        </div>\n\n        <div class=\"study-card\">\n            <h2>🚨 Rode LED</h2>\n            <p>Gaat aan wanneer een waarschuwing actief is.</p>\n        </div>\n\n        <footer>Smart Study Buddy | Walid Elmahmoudi</footer>\n    </div>\n</template>\n\n<style>\n.study-info {\n    background: #0f172a;\n    color: white;\n    padding: 20px;\n    border-radius: 15px;\n    font-family: Arial, sans-serif;\n}\n\n.study-info h1 {\n    color: #38bdf8;\n    text-align: center;\n    font-size: 26px;\n}\n\n.study-card {\n    background: #1e293b;\n    padding: 15px;\n    margin-top: 12px;\n    border-radius: 10px;\n    border-left: 4px solid #38bdf8;\n}\n\n.study-card h2 {\n    color: #38bdf8;\n    font-size: 18px;\n}\n\n.study-info footer {\n    text-align: center;\n    margin-top: 20px;\n    color: #94a3b8;\n    font-size: 12px;\n}\n</style>\n",
+        "noerr": 0,
+        "storeOutMessages": true,
+        "passthru": true,
+        "resendOnRefresh": true,
+        "templateScope": "local",
+        "className": "",
+        "x": 750,
+        "y": 2680,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "f443a6cbeb440723",
+        "type": "global-config",
+        "env": [],
+        "modules": {
+            "node-red-node-serialport": "2.1.1",
+            "@flowfuse/node-red-dashboard": "1.39.0"
+        }
+    }
+]
