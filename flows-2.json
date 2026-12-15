@@ -1,0 +1,144 @@
+[
+    {
+        "id": "8a43291cce211cd8",
+        "type": "ui-button",
+        "z": "a82fd56a1a1be24f",
+        "group": "fe3090fdbad9c263",
+        "name": "Reset statistieken",
+        "label": "Reset statistieken",
+        "order": 2,
+        "width": 0,
+        "height": 0,
+        "emulateClick": false,
+        "tooltip": "",
+        "color": "",
+        "bgcolor": "",
+        "className": "",
+        "icon": "",
+        "iconPosition": "left",
+        "payload": "reset ",
+        "payloadType": "str",
+        "topic": "topic",
+        "topicType": "msg",
+        "buttonColor": "",
+        "textColor": "",
+        "iconColor": "",
+        "enableClick": true,
+        "enablePointerdown": false,
+        "pointerdownPayload": "",
+        "pointerdownPayloadType": "str",
+        "enablePointerup": false,
+        "pointerupPayload": "",
+        "pointerupPayloadType": "str",
+        "x": 190,
+        "y": 1980,
+        "wires": [
+            [
+                "694f7d7210e3b3fe",
+                "f1d53d9d7447ec5b",
+                "1d641e642c733131"
+            ]
+        ]
+    },
+    {
+        "id": "fe3090fdbad9c263",
+        "type": "ui-group",
+        "name": "Instellingen",
+        "page": "c6e63c7bef60d4d8",
+        "width": 6,
+        "height": 1,
+        "order": 4,
+        "showTitle": true,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default",
+        "keepLoaded": false,
+        "tab": ""
+    },
+    {
+        "id": "c6e63c7bef60d4d8",
+        "type": "ui-page",
+        "name": "Overzicht",
+        "ui": "500f06e51a1e3056",
+        "path": "/overzicht",
+        "icon": "home",
+        "layout": "grid",
+        "theme": "cb727494052e32a9",
+        "breakpoints": [
+            {
+                "name": "Default",
+                "px": "0",
+                "cols": "3"
+            },
+            {
+                "name": "Tablet",
+                "px": "576",
+                "cols": "6"
+            },
+            {
+                "name": "Small Desktop",
+                "px": "768",
+                "cols": "9"
+            },
+            {
+                "name": "Desktop",
+                "px": "1024",
+                "cols": "12"
+            }
+        ],
+        "tabs": [],
+        "untabbedGroups": "tabs",
+        "order": 1,
+        "className": "",
+        "visible": true,
+        "disabled": false
+    },
+    {
+        "id": "500f06e51a1e3056",
+        "type": "ui-base",
+        "name": "Smart Study Buddy",
+        "path": "/dashboard",
+        "appIcon": "",
+        "includeClientData": true,
+        "acceptsClientConfig": [
+            "ui-notification",
+            "ui-control"
+        ],
+        "showPathInSidebar": false,
+        "headerContent": "page",
+        "navigationStyle": "default",
+        "titleBarStyle": "default",
+        "showReconnectNotification": true,
+        "notificationDisplayTime": 1,
+        "showDisconnectNotification": true,
+        "allowInstall": false
+    },
+    {
+        "id": "cb727494052e32a9",
+        "type": "ui-theme",
+        "name": "Smart Study Buddy Theme.",
+        "colors": {
+            "surface": "#0f172a",
+            "primary": "#94e3fe",
+            "bgPage": "#1e293b",
+            "groupBg": "#11053b",
+            "groupOutline": "#444444"
+        },
+        "sizes": {
+            "density": "default",
+            "pagePadding": "16px",
+            "groupGap": "16px",
+            "groupBorderRadius": "16px",
+            "widgetGap": "12px"
+        }
+    },
+    {
+        "id": "48194bbcfeef628e",
+        "type": "global-config",
+        "env": [],
+        "modules": {
+            "@flowfuse/node-red-dashboard": "1.39.0"
+        }
+    }
+]
