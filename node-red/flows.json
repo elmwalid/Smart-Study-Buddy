@@ -8,6 +8,27 @@
         "env": []
     },
     {
+        "id": "09331e0d9924f0f4",
+        "type": "group",
+        "z": "a82fd56a1a1be24f",
+        "style": {
+            "stroke": "#999999",
+            "stroke-opacity": "1",
+            "fill": "none",
+            "fill-opacity": "1",
+            "label": true,
+            "label-position": "nw",
+            "color": "#767676"
+        },
+        "nodes": [
+            "3a9176c7591a5150"
+        ],
+        "x": 214,
+        "y": 1239,
+        "w": 212,
+        "h": 82
+    },
+    {
         "id": "7776fe827761ce5a",
         "type": "serial-port",
         "name": "",
@@ -50,19 +71,19 @@
     {
         "id": "cb727494052e32a9",
         "type": "ui-theme",
-        "name": "Default Theme",
+        "name": "Smart Study Buddy Theme.",
         "colors": {
-            "surface": "#fcfcfd",
-            "primary": "#0d74ce",
-            "bgPage": "#f9f9fb",
-            "groupBg": "#ffffff",
-            "groupOutline": "#d9d9e0"
+            "surface": "#0f172a",
+            "primary": "#94e3fe",
+            "bgPage": "#1e293b",
+            "groupBg": "#11053b",
+            "groupOutline": "#444444"
         },
         "sizes": {
             "density": "default",
-            "pagePadding": "12px",
-            "groupGap": "12px",
-            "groupBorderRadius": "4px",
+            "pagePadding": "16px",
+            "groupGap": "16px",
+            "groupBorderRadius": "16px",
             "widgetGap": "12px"
         }
     },
@@ -101,13 +122,13 @@
         "untabbedGroups": "tabs",
         "order": 1,
         "className": "",
-        "visible": "true",
-        "disabled": "false"
+        "visible": true,
+        "disabled": false
     },
     {
         "id": "7f6f42b54e308836",
         "type": "ui-group",
-        "name": "Smart Study Buddy",
+        "name": "Live sensoren",
         "page": "c6e63c7bef60d4d8",
         "width": 6,
         "height": 1,
@@ -123,14 +144,15 @@
     {
         "id": "a3d643f22af77097",
         "type": "ui-group",
-        "name": "Group 2",
+        "name": "Status & statistieken",
         "page": "c6e63c7bef60d4d8",
         "width": 6,
         "height": 1,
         "order": 2,
+        "showTitle": true,
         "className": "",
-        "visible": true,
-        "disabled": false,
+        "visible": "true",
+        "disabled": "false",
         "groupType": "default",
         "keepLoaded": false,
         "tab": ""
@@ -190,13 +212,64 @@
         "tab": ""
     },
     {
+        "id": "6a699767d0647eea",
+        "type": "ui-group",
+        "name": "Grafieken",
+        "page": "c6e63c7bef60d4d8",
+        "width": 6,
+        "height": 1,
+        "order": 3,
+        "showTitle": true,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default",
+        "keepLoaded": false,
+        "tab": ""
+    },
+    {
+        "id": "fe3090fdbad9c263",
+        "type": "ui-group",
+        "name": "Instellingen",
+        "page": "c6e63c7bef60d4d8",
+        "width": 6,
+        "height": 1,
+        "order": 4,
+        "showTitle": true,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default",
+        "keepLoaded": false,
+        "tab": ""
+    },
+    {
+        "id": "78214bacb830eec2",
+        "type": "ui-theme",
+        "name": "Theme 2",
+        "colors": {
+            "surface": "#fcfcfd",
+            "primary": "#0d74ce",
+            "bgPage": "#f9f9fb",
+            "groupBg": "#ffffff",
+            "groupOutline": "#d9d9e0"
+        },
+        "sizes": {
+            "density": "default",
+            "pagePadding": "12px",
+            "groupGap": "12px",
+            "groupBorderRadius": "4px",
+            "widgetGap": "12px"
+        }
+    },
+    {
         "id": "a85709c737d8550e",
         "type": "serial in",
         "z": "a82fd56a1a1be24f",
         "name": "serial in ",
         "serial": "7776fe827761ce5a",
         "x": 530,
-        "y": 1960,
+        "y": 1560,
         "wires": [
             [
                 "fea40d7b1a06f18b"
@@ -216,7 +289,7 @@
         "statusVal": "",
         "statusType": "auto",
         "x": 1140,
-        "y": 2080,
+        "y": 1720,
         "wires": []
     },
     {
@@ -231,8 +304,8 @@
         "initialize": "",
         "finalize": "",
         "libs": [],
-        "x": 770,
-        "y": 2300,
+        "x": 850,
+        "y": 1680,
         "wires": [
             [
                 "dd5fea351461554a",
@@ -254,7 +327,7 @@
         "z": "a82fd56a1a1be24f",
         "name": "Temperatuurmeter",
         "group": "7f6f42b54e308836",
-        "order": 9,
+        "order": 1,
         "value": "payload",
         "valueType": "msg",
         "width": 3,
@@ -349,7 +422,7 @@
         "z": "a82fd56a1a1be24f",
         "name": "Afstandsmeter",
         "group": "7f6f42b54e308836",
-        "order": 11,
+        "order": 2,
         "value": "payload",
         "valueType": "msg",
         "width": 3,
@@ -401,11 +474,10 @@
         "id": "e4ffa7e010064aac",
         "type": "ui-chart",
         "z": "a82fd56a1a1be24f",
-        "d": true,
-        "group": "7f6f42b54e308836",
+        "group": "6a699767d0647eea",
         "name": "Afstandsgrafiek",
         "label": "Afstand doorheen de tijd",
-        "order": 12,
+        "order": 1,
         "chartType": "line",
         "category": "topic",
         "categoryType": "msg",
@@ -420,8 +492,8 @@
         "yAxisLabel": "Afstand (cm)",
         "yAxisProperty": "payload",
         "yAxisPropertyType": "msg",
-        "ymin": "",
-        "ymax": "400",
+        "ymin": "0",
+        "ymax": "100",
         "bins": 10,
         "action": "append",
         "stackSeries": false,
@@ -485,7 +557,7 @@
         "type": "ui-text",
         "z": "a82fd56a1a1be24f",
         "group": "7f6f42b54e308836",
-        "order": 10,
+        "order": 3,
         "width": 0,
         "height": 0,
         "name": "Ruwe temperatuurwaarde",
@@ -528,8 +600,8 @@
         "id": "3d1030b036badf9b",
         "type": "ui-text",
         "z": "a82fd56a1a1be24f",
-        "group": "7f6f42b54e308836",
-        "order": 8,
+        "group": "a3d643f22af77097",
+        "order": 5,
         "width": 0,
         "height": 0,
         "name": "Joystickstatus",
@@ -572,8 +644,8 @@
         "id": "88035179efd5be5b",
         "type": "ui-text",
         "z": "a82fd56a1a1be24f",
-        "group": "7f6f42b54e308836",
-        "order": 7,
+        "group": "a3d643f22af77097",
+        "order": 1,
         "width": 0,
         "height": 0,
         "name": "LED-status",
@@ -604,8 +676,8 @@
         "initialize": "",
         "finalize": "",
         "libs": [],
-        "x": 570,
-        "y": 2560,
+        "x": 1030,
+        "y": 1860,
         "wires": [
             [
                 "18cd879f63b40bb6"
@@ -616,8 +688,8 @@
         "id": "18cd879f63b40bb6",
         "type": "ui-text",
         "z": "a82fd56a1a1be24f",
-        "group": "7f6f42b54e308836",
-        "order": 6,
+        "group": "a3d643f22af77097",
+        "order": 4,
         "width": 0,
         "height": 0,
         "name": "Gemiddelde temperatuur",
@@ -632,8 +704,8 @@
         "className": "",
         "value": "payload",
         "valueType": "msg",
-        "x": 930,
-        "y": 2400,
+        "x": 710,
+        "y": 1780,
         "wires": []
     },
     {
@@ -649,7 +721,7 @@
         "finalize": "",
         "libs": [],
         "x": 550,
-        "y": 2400,
+        "y": 1700,
         "wires": [
             [
                 "e06b05f9374cde06"
@@ -660,10 +732,10 @@
         "id": "8a43291cce211cd8",
         "type": "ui-button",
         "z": "a82fd56a1a1be24f",
-        "group": "7f6f42b54e308836",
+        "group": "fe3090fdbad9c263",
         "name": "Reset statistieken",
         "label": "Reset statistieken",
-        "order": 5,
+        "order": 2,
         "width": 0,
         "height": 0,
         "emulateClick": false,
@@ -687,8 +759,8 @@
         "enablePointerup": false,
         "pointerupPayload": "",
         "pointerupPayloadType": "str",
-        "x": 230,
-        "y": 2060,
+        "x": 210,
+        "y": 1600,
         "wires": [
             [
                 "694f7d7210e3b3fe",
@@ -709,8 +781,8 @@
         "initialize": "",
         "finalize": "",
         "libs": [],
-        "x": 950,
-        "y": 1420,
+        "x": 930,
+        "y": 1180,
         "wires": [
             [
                 "e547ea9329130ab2"
@@ -721,8 +793,8 @@
         "id": "e547ea9329130ab2",
         "type": "ui-text",
         "z": "a82fd56a1a1be24f",
-        "group": "7f6f42b54e308836",
-        "order": 4,
+        "group": "a3d643f22af77097",
+        "order": 3,
         "width": 0,
         "height": 0,
         "name": "Studiestatus",
@@ -745,7 +817,7 @@
         "id": "327f56804cf4ba1a",
         "type": "ui-slider",
         "z": "a82fd56a1a1be24f",
-        "group": "7f6f42b54e308836",
+        "group": "fe3090fdbad9c263",
         "name": "Temperatuurslider",
         "label": "Maximumtemperatuur",
         "tooltip": "",
@@ -768,8 +840,8 @@
         "colorTrack": "",
         "colorThumb": "",
         "showTextField": false,
-        "x": 470,
-        "y": 1560,
+        "x": 370,
+        "y": 1120,
         "wires": [
             [
                 "b1fad51679be2e39"
@@ -798,8 +870,8 @@
         "initialize": "",
         "finalize": "",
         "libs": [],
-        "x": 810,
-        "y": 1700,
+        "x": 790,
+        "y": 1500,
         "wires": [
             [
                 "9bba792ab64cd5e4"
@@ -810,11 +882,12 @@
         "id": "3a9176c7591a5150",
         "type": "ui-slider",
         "z": "a82fd56a1a1be24f",
-        "group": "7f6f42b54e308836",
+        "g": "09331e0d9924f0f4",
+        "group": "fe3090fdbad9c263",
         "name": "Afstandsslider",
         "label": "Minimumafstand (cm)",
         "tooltip": "",
-        "order": 2,
+        "order": 1,
         "width": 0,
         "height": 0,
         "passthru": false,
@@ -833,8 +906,8 @@
         "colorTrack": "",
         "colorThumb": "",
         "showTextField": false,
-        "x": 550,
-        "y": 1760,
+        "x": 320,
+        "y": 1280,
         "wires": [
             [
                 "e914e45e73a97660"
@@ -854,7 +927,7 @@
         "finalize": "",
         "libs": [],
         "x": 1220,
-        "y": 1800,
+        "y": 1500,
         "wires": [
             [
                 "9bba792ab64cd5e4"
@@ -865,8 +938,8 @@
         "id": "e06b05f9374cde06",
         "type": "ui-text",
         "z": "a82fd56a1a1be24f",
-        "group": "7f6f42b54e308836",
-        "order": 1,
+        "group": "a3d643f22af77097",
+        "order": 2,
         "width": 0,
         "height": 0,
         "name": "Aantal waarschuwingen",
@@ -881,8 +954,8 @@
         "className": "",
         "value": "payload",
         "valueType": "msg",
-        "x": 570,
-        "y": 2480,
+        "x": 270,
+        "y": 1780,
         "wires": []
     },
     {
@@ -906,8 +979,8 @@
         "topic": "",
         "payload": "",
         "payloadType": "date",
-        "x": 690,
-        "y": 1500,
+        "x": 670,
+        "y": 1140,
         "wires": [
             [
                 "dd5fea351461554a"
@@ -927,8 +1000,8 @@
         "targetType": "msg",
         "statusVal": "",
         "statusType": "auto",
-        "x": 440,
-        "y": 2060,
+        "x": 420,
+        "y": 1520,
         "wires": []
     },
     {
@@ -950,19 +1023,37 @@
         "resendOnRefresh": true,
         "templateScope": "local",
         "className": "",
-        "x": 750,
-        "y": 2680,
+        "x": 650,
+        "y": 1960,
         "wires": [
             []
         ]
     },
     {
-        "id": "f443a6cbeb440723",
-        "type": "global-config",
-        "env": [],
-        "modules": {
-            "node-red-node-serialport": "2.1.1",
-            "@flowfuse/node-red-dashboard": "1.39.0"
-        }
+        "id": "a387194a6c667893",
+        "type": "inject",
+        "z": "a82fd56a1a1be24f",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "",
+        "payloadType": "date",
+        "x": 640,
+        "y": 660,
+        "wires": [
+            []
+        ]
     }
 ]
