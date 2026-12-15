@@ -62,7 +62,7 @@ bekijken en de waarschuwingsgrenzen aanpassen.
 ## Tier 2 checklist
 
 - [x] Drie inputcomponenten
-- [ ] Minstens een component niet gebruikt in de les (te bevestigen)
+- [x] Joystick: inputcomponent niet gebruikt in de les
 - [x] Twee dashboardbedieningen
 - [x] Instelbare waarschuwingsgrenzen
 - [x] Bewegend gemiddelde
